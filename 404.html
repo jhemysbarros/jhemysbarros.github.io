@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <title>Página não encontrada — Jhemys Barros</title>
+    <title>Página não encontrada · Page not found — Jhemys Barros</title>
     <meta name="color-scheme" content="dark light" />
     <script>
       // Mesmo tema do site (F1F-07, DT-11): a escolha salva pelo botão ou, sem ela, o tema do sistema.
@@ -72,6 +72,16 @@
         display: block;
         color: var(--destaque);
       }
+      /* A mesma página serve os dois idiomas (F1C-05, DT-12): o host não sabe de qual veio o visitante. */
+      p {
+        margin: 0 0 2rem;
+        font-size: 1.25rem;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
       a {
         display: inline-block;
         padding: 1rem;
@@ -90,7 +100,11 @@
   <body>
     <main>
       <h1><span>Erro 404</span> Página não encontrada</h1>
-      <a href="/">Voltar à página inicial</a>
+      <p lang="en">Error 404 · Page not found</p>
+      <nav aria-label="Páginas iniciais">
+        <a href="/">Voltar à página inicial</a>
+        <a href="/en/" lang="en" hreflang="en">Go to the home page in English</a>
+      </nav>
     </main>
   </body>
 </html>

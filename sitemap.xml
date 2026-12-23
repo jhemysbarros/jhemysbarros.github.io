@@ -1,8 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jhemysbarros.com.br/</loc></url>
-  <url><loc>https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/</loc></url>
-  <url><loc>https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/</loc></url>
-  <url><loc>https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/</loc></url>
-  <url><loc>https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jhemysbarros.com.br/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/en/projects/credit-offers/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/credit-offers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/en/projects/reverse-auctions/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/reverse-auctions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/en/projects/shopping-cart/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/shopping-cart/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/en/projects/vehicle-financing/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/vehicle-financing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/shopping-cart/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/carrinho-de-compras/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/vehicle-financing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/financiamento-de-veiculos/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/reverse-auctions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/pregoes-eletronicos/"/>
+  </url>
+  <url><loc>https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhemysbarros.com.br/en/projects/credit-offers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhemysbarros.com.br/pt/projetos/vitrine-de-credito/"/>
+  </url>
 </urlset>
