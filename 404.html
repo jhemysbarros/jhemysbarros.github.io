@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Página não encontrada — Jhemys Barros</title>
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      // Mesmo tema do site (F1F-07, DT-11): a escolha salva pelo botão ou, sem ela, o tema do sistema.
+      try {
+        var tema = localStorage.getItem('tema');
+        if (tema === 'light' || tema === 'dark') document.documentElement.dataset.theme = tema;
+      } catch (erro) {}
+    </script>
     <style>
       @font-face {
         font-family: Barlow;
@@ -15,13 +23,37 @@
         font-style: italic;
         font-display: swap;
       }
+      /* Cores do site: escuro por padrão; claro com a escolha salva ou com o sistema no claro. */
+      :root {
+        color-scheme: dark;
+        --fundo: #08090f;
+        --texto: #f8fbff;
+        --destaque: #3997ff;
+        --foco: white;
+      }
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --fundo: #f3f7ff;
+        --texto: #0b1226;
+        --destaque: #1059c4;
+        --foco: #0b1226;
+      }
+      @media (prefers-color-scheme: light) {
+        :root:not([data-theme='dark']) {
+          color-scheme: light;
+          --fundo: #f3f7ff;
+          --texto: #0b1226;
+          --destaque: #1059c4;
+          --foco: #0b1226;
+        }
+      }
       body {
         display: grid;
         align-items: center;
         min-height: 100svh;
         margin: 0;
-        background: #08090f;
-        color: #f8fbff;
+        background: var(--fundo);
+        color: var(--texto);
         font:
           1rem Arial,
           sans-serif;
@@ -38,18 +70,19 @@
       }
       span {
         display: block;
-        color: #3997ff;
+        color: var(--destaque);
       }
       a {
         display: inline-block;
         padding: 1rem;
         background: #1265d8;
         border-radius: 5px;
-        color: inherit;
+        /* Fixa: sobre o azul, nos dois temas. */
+        color: #f8fbff;
         text-decoration: none;
       }
       a:focus-visible {
-        outline: 3px solid white;
+        outline: 3px solid var(--foco);
         outline-offset: 4px;
       }
     </style>
